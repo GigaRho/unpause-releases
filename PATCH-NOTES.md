@@ -20,7 +20,8 @@ Launcher games (Windows) and Game Jolt games show in your Library, marked experi
 from free services that need no account and are on from the first start; a no you gave an earlier alpha stays a no, and
 Settings › Pictures and details turns them off. Play downloads only RetroArch cores whose license allows it. Known:
 Windows handhelds and Linux are previews; Mac and Android have no public download yet; a game whose save folder Unpause
-does not know is not backed up.
+does not know is not backed up; on Linux, updating from 0.2.0-alpha.5 has not been tested. If it fails, download the new
+version from the Releases page.
 
 ## 0.2.0-alpha.5 — a new look, your saves kept safe, and a launcher for the couch (2026‑10‑11)
 
