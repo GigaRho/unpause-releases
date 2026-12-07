@@ -3,6 +3,25 @@
 What changed in each version of Unpause, newest first, written for players. Each release on the [Releases](https://github.com/GigaRho/unpause-releases/releases)
 page carries the same notes, and Settings › Updates shows them under What's new before you install.
 
+## 0.2.0-alpha.7 — more games start, controls your way, and less work for your PC (2026‑12‑07)
+
+This update follows 0.2.0-alpha.5. Highlights:
+
+- **More of your games start**: web games, Doom and Quake source ports, and new systems from Sega NAOMI to the
+  Commander X16 open from your library.
+- **Your saves, your time, your notes**: where Unpause knows a game's save folder, it backs up your saves around play,
+  and the game's page keeps your runs, notes and play time.
+- **Made to fit your hands**: use a controller with one hand, change any key or button, or browse the Library with a
+  screen reader.
+
+Also: Theater to keep your game beside what you need, a break timer with quiet hours, RetroAchievements, play time for
+games you start outside Unpause on Windows, and much less work for your processor with a large library. Rockstar Games
+Launcher games (Windows) and Game Jolt games show in your Library, marked experimental. Pictures and game details come
+from free services that need no account and are on from the first start; a no you gave an earlier alpha stays a no, and
+Settings › Pictures and details turns them off. Play downloads only RetroArch cores whose license allows it. Known:
+Windows handhelds and Linux are previews; Mac and Android have no public download yet; a game whose save folder Unpause
+does not know is not backed up.
+
 ## 0.2.0-alpha.5 — a new look, your saves kept safe, and a launcher for the couch (2026‑10‑11)
 
 Ten days after alpha.4: Unpause looks different everywhere, keeps your saves, and fills a TV. Highlights:

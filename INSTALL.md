@@ -81,8 +81,9 @@ Permissions › **Is executable**, and double‑click it. To see it in Gaming Mo
 
 Home asks for the folders where your game files are, looks for your emulators, and reads what your stores installed on this
 computer (no sign‑in is needed). About 30 seconds after it starts, Unpause checks online for a new version of itself and
-of the emulators it can install; Pause updates in Settings › Updates and privacy stops that. Pictures and game details are
-looked up online only once you say yes. [PRIVACY.md](https://github.com/GigaRho/unpause-releases/blob/main/PRIVACY.md)
+of the emulators it can install; Pause updates in Settings › Updates and privacy stops that. Pictures and game details come from free
+services that need no account and are on from the first start (Settings › Pictures and details turns them off); a service
+with an account is used only if you connect one. [PRIVACY.md](https://github.com/GigaRho/unpause-releases/blob/main/PRIVACY.md)
 lists every address it reaches. That's it: pick a game and press Play. If you used Unpause under
 its old name, RetrUX, your library, artwork, backups and saved cards move over by themselves on the first start, and the old
 folder stays as a backup.
